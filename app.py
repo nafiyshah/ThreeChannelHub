@@ -1,6 +1,8 @@
 
 import streamlit as st
 from datetime import date
+from openai import OpenAI
+from supabase import create_client
 
 st.set_page_config(
     page_title="ThreeChannelHub",
