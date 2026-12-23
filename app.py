@@ -9,7 +9,11 @@ st.set_page_config(
     page_icon="🌐",
     layout="wide"
 )
-
+# SUPABASE CONNECTION
+supabase = create_client(
+    st.secrets["SUPABASE_URL"],
+    st.secrets["SUPABASE_KEY"]
+)
 # ---------------- CHANNELS ----------------
 
 CHANNELS = {
